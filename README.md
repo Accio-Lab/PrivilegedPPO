@@ -7,7 +7,7 @@ Xintong Zhang<sup>1,2</sup>, Yingqi Peng<sup>1</sup>, Zicheng Liu<sup>1</sup>, W
 
 <sup>†</sup> Corresponding authors. This work was done during Xintong Zhang’s internship at the Accio Team, Alibaba Group.
 
-[Project Page](https://accio-lab.github.io/PrivilegedPPO/) · [Method](#method) · [Training Curves](#training-curves) · [Benchmark Results](#benchmark-results) · [Analysis](#analysis) · [Case Studies](#case-studies) · [Discussion](#discussion) · [Citation](#citation)
+[Project Page](https://accio-lab.github.io/PrivilegedPPO/) · [Method](#method) · [Training Curves](#training-curves) · [Benchmark Results](#benchmark-results) · [Analysis](#analysis) · [Case Studies](#case-studies) · [Citation](#citation)
 
 ## Overview
 
@@ -133,12 +133,6 @@ We selected one task per domain where Privileged PPO scored higher. At step 150,
 - **Terminal.** The agent saved a SQL command instead of its execution plan and received zero reward. On the final answer, the mean raw advantage shifted from −0.199 with the standard critic to −0.855 with the privileged critic.
 
 [View the three annotated trajectories on the project page](https://accio-lab.github.io/PrivilegedPPO/#cases)
-
-## Discussion
-
-A reference solution shows one way to complete a task. Evaluation criteria specify what the evaluator checks. This distinction matters when several approaches look plausible from the interaction history, as in the two patches above.
-
-Larger gains in critic EV did not consistently translate into larger gains in training reward. Code showed the smallest EV gain and the largest improvement in ranking attempts at the same task. With the actor and trajectories held fixed, shifts in each trajectory's mean advantage explained most of the change in raw advantages. Zero-reward attempts accounted for a larger share of the batch gradient projection in all three domains.
 
 ## Citation
 
