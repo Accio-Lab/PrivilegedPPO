@@ -7,7 +7,7 @@
 
 <sup>†</sup> Corresponding authors. This work was done during Xintong Zhang’s internship at the Accio Team, Alibaba Group.
 
-[Project Page](https://accio-lab.github.io/PrivilegedPPO/) · [Method](#method) · [Training Curves](#training-curves) · [Benchmark Results](#benchmark-results) · [Analysis](#analysis) · [Case Studies](#case-studies) · [Citation](#citation)
+[Paper](https://arxiv.org/pdf/2612.46772) · [Project Page](https://accio-lab.github.io/PrivilegedPPO/) · [Method](#method) · [Training Curves](#training-curves) · [Benchmark Results](#benchmark-results) · [Analysis](#analysis) · [Case Studies](#case-studies) · [Citation](#citation)
 
 ## Overview
 
