@@ -1,6 +1,6 @@
 # A Deep Dive into Privileged Critics for Agentic RL
 
-Xintong Zhang<sup>1,2</sup>, Yingqi Peng<sup>1</sup>, Zicheng Liu<sup>1</sup>, Wenhui Chen<sup>1</sup>, Shuyi Ouyang<sup>1</sup>, Zijian Zou<sup>1</sup>, Guannan Zhang<sup>1</sup>, Yuwei Wu<sup>2</sup>, Zhi Gao<sup>2,†</sup>, Hongwei Xue<sup>1,†</sup>
+[Xintong Zhang](https://github.com/xtong-zhang)<sup>1,2</sup>, [Yingqi Peng](https://accio-lab.github.io/PrivilegedPPO/)<sup>1</sup>, [Zicheng Liu](https://scholar.google.com/citations?user=PbA_HO0AAAAJ)<sup>1</sup>, [Wenhui Chen](https://accio-lab.github.io/PrivilegedPPO/)<sup>1</sup>, [Shuyi Ouyang](https://scholar.google.com/citations?user=pQgChLEAAAAJ&hl=zh-CN)<sup>1</sup>, [Zijian Zou](https://accio-lab.github.io/PrivilegedPPO/)<sup>1</sup>, [Guannan Zhang](https://accio-lab.github.io/PrivilegedPPO/)<sup>1</sup>, [Yuwei Wu](https://scholar.google.com/citations?user=MUF2MeAAAAAJ)<sup>2</sup>, [Zhi Gao](https://zhigao2017.github.io/)<sup>2,†</sup>, [Hongwei Xue](https://hellwayxue.github.io/)<sup>1,†</sup>
 
 <sup>1</sup> Accio Team, Alibaba Group<br>
 <sup>2</sup> Beijing Key Laboratory of Intelligent Information Technology, School of Computer Science & Technology, Beijing Institute of Technology
